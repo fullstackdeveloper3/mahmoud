@@ -1,0 +1,136 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    text-align: center;
+}
+header {
+    background: #282c34;
+    color: white;
+    padding: 30px;
+}
+.search-box {
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    max-width: 600px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    display: flex;
+    gap: 10px;
+}
+input, select, button {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+input { flex: 2; }
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover { background: #0056b3; }
+
+.cards-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+.card {
+    background: white;
+    width: 320px;
+    text-align: left;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border-top: 5px solid #007bff;
+}
+.card-content { padding: 15px; }
+.badge {
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    color: white;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+/* Language Colors */
+.HTML { background: #e34c26; }
+.CSS { background: #264de4; }
+.JavaScript { background: #f7df1e; color: black; }
+.Python { background: #306998; }
+.Cpp { background: #00599c; }
+
+.code-block {
+    background: #1e1e1e;
+    color: #dcdcdc;
+    padding: 10px;
+    border-radius: 5px;
+    font-family: monospace;
+    overflow-x: auto;
+    font-size: 13px;
+}
+.quiz-section {
+    background: #f9f9f9;
+    padding: 15px;
+    border-top: 1px solid #eee;
+}
+.quiz-input { width: 60%; margin-top: 5px; padding: 5px; }
+.check-btn { background: #28a745; padding: 6px 12px; font-size: 12px; }
+.msg { font-size: 13px; font-weight: bold; margin-left: 5px; display: block; margin-top:5px;}
+/* Add these to your existing CSS */
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#authSection input {
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    margin-right: 5px;
+}
+
+#authSection button {
+    padding: 8px 15px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.secondary-btn { background-color: #17a2b8 !important; }
+.logout-btn { background-color: #dc3545 !important; margin-left: 10px; }
+
+.score-badge {
+    background: #ffc107;
+    color: #333;
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+#userInfo {
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 16px;
+}
+
+/* Ensure header has enough space */
+header {
+    padding: 20px;
+    background: #282c34;
+    color: white;
+}

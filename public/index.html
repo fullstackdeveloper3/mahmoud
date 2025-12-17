@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Master Dictionary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>🚀 Code Master</h1>
+            
+            <div id="authSection">
+                <div id="loginForm">
+                    <input type="text" id="username" placeholder="Username">
+                    <input type="password" id="password" placeholder="Password">
+                    <button onclick="login()">Login</button>
+                    <button onclick="register()" class="secondary-btn">Register</button>
+                </div>
+                <div id="userInfo" style="display:none;">
+                    <span>👤 <span id="displayUser"></span></span>
+                    <span class="score-badge">⭐ Score: <span id="displayScore">0</span></span>
+                    <button onclick="logout()" class="logout-btn">Logout</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search commands...">
+            <select id="langSelect">
+                <option value="all">All Languages</option>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="JavaScript">JavaScript</option>
+                <option value="Python">Python</option>
+                <option value="Cpp">C++</option>
+            </select>
+            <button onclick="filterData()">Search</button>
+        </div>
+
+        <div id="cardsContainer" class="cards-grid"></div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
